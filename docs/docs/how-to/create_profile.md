@@ -385,10 +385,10 @@ repository: # Would return an error while creating
 
 In the example above, even though the `name` field is omitted on the second
 rule, Minder returns an error while creating this profile because a rule named
-after its rule type conflicts with an unnamed rule of the same type. A rule
-named after the rule type's `display_name` (case-insensitively), or two unnamed
-rules whose rule types share the same `display_name`, will also return an error
-under the same entity.
+after its rule type conflicts with an unnamed rule of the same type. You also
+get an error if a rule has the same name, in any letter case, as the
+`display_name` an unnamed rule would get, or if two unnamed rules would get the
+same `display_name`.
 
 ### Example
 
